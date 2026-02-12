@@ -1,0 +1,640 @@
+[
+  {
+    "model": "MiniMax - Hailuo 2.3 Pro",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "MiniMax - Hailuo 2.3 Pro Fast",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "PixVerse v5",
+    "duration": "5s",
+    "resolution": "360p"
+  },
+  {
+    "model": "PixVerse v5",
+    "duration": "5s",
+    "resolution": "540p"
+  },
+  {
+    "model": "PixVerse v5",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "PixVerse v5",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "5s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "10s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "10s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Alibaba - Wan 2.5",
+    "duration": "10s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "2s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "2s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "3s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "3s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "4s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "6s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "7s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "7s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Vidu Q2 Turbo",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "2s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "2s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "2s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "3s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "3s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "3s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "4s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "4s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "4s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "5s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "6s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "6s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "7s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "7s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "7s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "8s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "9s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "9s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "9s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "10s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "10s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "10s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "11s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "11s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "11s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "12s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "12s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro Fast",
+    "duration": "12s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "OpenAI - Sora 2",
+    "duration": "12s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "12s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "12s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "4s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "5s",
+    "resolution": "540p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "9s",
+    "resolution": "540p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "9s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Luma - Ray 2 Flash",
+    "duration": "9s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "5s",
+    "resolution": "540p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "9s",
+    "resolution": "540p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "9s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Luma - Ray 2",
+    "duration": "9s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "2s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "2s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "2s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "3s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "3s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "3s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "4s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "4s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "4s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "5s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "5s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "5s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "6s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "6s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "7s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "7s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "7s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "8s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "9s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "9s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "9s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "10s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "10s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "10s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "11s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "11s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "11s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "12s",
+    "resolution": "480p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "12s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "12s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Google - Veo 3.1 Fast",
+    "duration": "4",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1 Fast",
+    "duration": "6s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1 Fast",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1 Fast",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Google - Veo 3.1 Fast",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "6s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "4s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "4s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "8s",
+    "resolution": "720p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "6s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Google - Veo 3.1",
+    "duration": "8s",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Kling 2.5 Turbo Pro",
+    "duration": "5s"
+  },
+  {
+    "model": "Kling 2.5 Turbo Pro",
+    "duration": "10s"
+  }
+]

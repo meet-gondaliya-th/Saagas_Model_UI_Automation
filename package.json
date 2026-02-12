@@ -1,0 +1,13 @@
+{
+  "name": "fairgen-playwright-project",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "4",
+    "resolution": "720p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "8",
+    "resolution": "1080p"
+  },
+  {
+    "model": "OpenAI - Sora 2 Pro",
+    "duration": "12",
+    "resolution": "1080p"
+  },
+  {
+    "model": "Bytedance - Seedance 1.0 Pro",
+    "duration": "11",
+    "resolution": "1080p"
+  }
+]

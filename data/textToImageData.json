@@ -1,0 +1,429 @@
+[
+  {
+    "model": "Flux.2 Pro",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Flux.2 Pro",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Flux.2 Pro",
+    "aspectRatio": "1:1 HD"
+  },
+  {
+    "model": "Flux.2 Pro",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "21:9"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "2:3"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "3:2"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "3:4"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "9:16"
+  },
+  {
+    "model": "Flux.2 Dev",
+    "aspectRatio": "9:21"
+  },
+  {
+    "model": "Flux 1.1 Pro",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Flux 1.1 Pro",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Flux 1.1 Pro",
+    "aspectRatio": "1:1 HD"
+  },
+  {
+    "model": "Flux 1.1 Pro",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "16:9",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "1:1",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "21:9",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "2:3",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:2",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:4",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:3",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:5",
+    "resolution": "1K"
+  },
+   {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "5:4",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "9:16",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "16:9",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "1:1",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "21:9",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "2:3",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:2",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:4",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:3",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:5",
+    "resolution": "2K"
+  },
+   {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "5:4",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "9:16",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "16:9",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "1:1",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "21:9",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "2:3",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:2",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "3:4",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:3",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "4:5",
+    "resolution": "4K"
+  },
+   {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "5:4",
+    "resolution": "4K"
+  },
+  {
+    "model": "Google - Nano Banana Pro",
+    "aspectRatio": "9:16",
+    "resolution": "4K"
+  } ,
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "21:9"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "2:3"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "3:2"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "3:4"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "9:16"
+  },
+  {
+    "model": "Flux.1 Kontext Max",
+    "aspectRatio": "9:21"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "21:9"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "2:3"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "3:2"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "3:4"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "9:16"
+  },
+  {
+    "model": "Flux.1 Kontext Pro",
+    "aspectRatio": "9:21"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "1:1 2K"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "1:1 4K"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "1:1 HD"
+  },
+  {
+    "model": "ByteDance - Seedream v4",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "16:9",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "1:1",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "3:4",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "4:3",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "9:16",
+    "resolution": "1K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "16:9",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "1:1",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "3:4",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "4:3",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Imagen 4 Ultra",
+    "aspectRatio": "9:16",
+    "resolution": "2K"
+  },
+  {
+    "model": "Google - Imagen 4 Fast",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Google - Imagen 4 Fast",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Google - Imagen 4 Fast",
+    "aspectRatio": "3:4"
+  },
+  {
+    "model": "Google - Imagen 4 Fast",
+    "aspectRatio": "4:3"
+  },
+  {
+    "model": "Google - Imagen 4 Fast",
+    "aspectRatio": "9:16"
+  },
+  {
+    "model": "OpenAI - GPT Image 1 Mini",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "OpenAI - GPT Image 1 Mini",
+    "aspectRatio": "2:3"
+  },
+  {
+    "model": "OpenAI - GPT Image 1 Mini",
+    "aspectRatio": "3:2"
+  },
+  {
+    "model": "OpenAI - GPT Image 1",
+    "aspectRatio": "1:1 HD"
+  },
+  {
+    "model": "OpenAI - GPT Image 1",
+    "aspectRatio": "2:3 HD"
+  },
+  {
+    "model": "OpenAI - GPT Image 1",
+    "aspectRatio": "3:2 HD"
+  },
+  {
+    "model": "Alibaba - Wan 2.5"
+  },
+  {
+    "model": "Tencent - Hunyuan Image 3.0",
+    "aspectRatio": "16:9"
+  },
+  {
+    "model": "Tencent - Hunyuan Image 3.0",
+    "aspectRatio": "1:1"
+  },
+  {
+    "model": "Tencent - Hunyuan Image 3.0",
+    "aspectRatio": "1:1 HD"
+  },
+  {
+    "model": "Tencent - Hunyuan Image 3.0",
+    "aspectRatio": "4:3"
+  }
+]
